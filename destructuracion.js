@@ -1,20 +1,23 @@
-let Deadpool = {
+let deadpool = {
     nombre: 'Wade',
-    apellido: 'Regeneración',
+    apellido: 'Winston',
     poder: 'Regeneración',
-    getNombre: function(){
+    getNombre: function (){
         return `${this.nombre} ${this.apellido} - poder: ${this.poder}`;
     }
-};
-// 1. Invocar una funcion 
-console.log(Deadpool.getNombre());
-//2. obtener atributos uno por uno 
-let nom = Deadpool.nombre;
-let ape = Deadpool.apellido;
-let pod = Deadpool.poder;
+}
+
+//1.Invocar una funcion 
+console.log(deadpool.getNombre());
+
+//2. Obtener los atributos uno por uno
+let nom = deadpool.nombre;
+let ape = deadpool.apellido;
+let pod = deadpool.poder;
 
 console.log(nom, ape, pod);
-//3.reestructuración
-let {primerNombre, apellido, poder} = Deadpool;
 
-console.log(primerNombre, apellido, poder);
+//3. Restructuración
+let {nombre, apellido, poder} = deadpool;
+
+console.log(nombre, apellido, poder);
